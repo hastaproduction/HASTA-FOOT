@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07130f"><meta name="description" content="HASTA FOOT — scores, matchs et actualités du football.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+<title>HASTA FOOT — Le football en direct</title>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#" aria-label="HASTA FOOT accueil"><span class="brand-mark">H</span><span>HASTA <b>FOOT</b></span></a><button id="searchToggle" class="icon-btn" aria-label="Rechercher">⌕</button></header>
+<main>
+<section class="welcome"><div><p class="eyebrow">LE FOOTBALL, EN UN SEUL ENDROIT</p><h1>Vivez chaque<br><em>match.</em></h1><p class="sub">Scores, calendriers et classements.</p></div><div class="ball" aria-hidden="true">⚽</div></section>
+<div id="searchPanel" class="search-panel hidden"><input id="searchInput" type="search" placeholder="Rechercher une équipe ou un match…" aria-label="Rechercher une équipe ou un match"></div>
+<nav class="tabs" aria-label="Navigation principale"><button class="tab active" data-view="live">En direct</button><button class="tab" data-view="today">Aujourd'hui</button><button class="tab" data-view="leagues">Compétitions</button><button class="tab" data-view="favorites">Favoris <span id="favCount">0</span></button></nav>
+<section class="content"><div class="section-heading"><div><p class="eyebrow" id="sectionEyebrow">SUIVI DES MATCHS</p><h2 id="sectionTitle">Les rencontres</h2></div><span class="live-indicator"><i></i> LIVE</span></div><div id="appContent" aria-live="polite"></div></section>
+<section class="notice"><span>ⓘ</span><p>Version de démarrage : les rencontres présentées sont des exemples. Connecte une API de résultats pour activer les scores réels en direct.</p></section>
+</main>
+<footer><span>HASTA FOOT</span><span>Créé par HASTA PRODUCTION</span></footer>
+<script src="app.js" defer></script>
+</body></html>
